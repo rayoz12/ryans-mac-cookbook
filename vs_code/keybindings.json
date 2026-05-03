@@ -1,0 +1,73 @@
+// Place your key bindings in this file to override the defaults
+[
+	{
+		"key": "home",
+		"command": "cursorHome",
+		"when": "textInputFocus"
+	},
+	{
+		"key": "end",
+		"command": "cursorEnd",
+		"when": "textInputFocus"
+	},
+	{
+		"key": "shift+home",
+		"command": "cursorHomeSelect",
+		"when": "textInputFocus"
+	},
+	{
+		"key": "shift+end",
+		"command": "cursorEndSelect",
+		"when": "textInputFocus"
+	},
+	{
+		"key": "cmd+left",
+		"command": "cursorWordStartLeft",
+		"when": "textInputFocus"
+	},
+	{
+		"key": "cmd+right",
+		"command": "cursorWordEndRight",
+		"when": "textInputFocus"
+	},
+	{
+		"key": "cmd+shift+left",
+		"command": "cursorWordStartLeftSelect",
+		"when": "textInputFocus"
+	},
+	{
+		"key": "cmd+shift+right",
+		"command": "cursorWordEndRightSelect",
+		"when": "textInputFocus"
+	},
+	{
+		"key": "cmd+backspace",
+		"command": "deleteWordLeft",
+		"when": "textInputFocus"
+	},
+	{
+		"key": "cmd+delete",
+		"command": "deleteWordRight",
+		"when": "textInputFocus"
+	},
+	{
+		"key": "cmd+home",
+		"command": "cursorTop",
+		"when": "textInputFocus"
+	},
+	{
+		"key": "cmd+end",
+		"command": "cursorBottom",
+		"when": "textInputFocus"
+	},
+	{
+		"key": "cmd+shift+home",
+		"command": "cursorTopSelect",
+		"when": "textInputFocus"
+	},
+	{
+		"key": "cmd+shift+end",
+		"command": "cursorBottomSelect",
+		"when": "textInputFocus"
+	}
+]
